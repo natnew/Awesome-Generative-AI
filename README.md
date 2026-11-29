@@ -937,6 +937,7 @@ Structured learning paths and certifications for AI skills.
 | [Axolotl](https://github.com/OpenAccess-AI-Collective/axolotl) | Fine-tuning | Easy configuration-based training |
 | [Unsloth](https://github.com/unslothai/unsloth) | Fast fine-tuning | 2x faster, 60% less memory |
 | [Delta League](https://deltaleague.ai/) | Crowdsourced model improvement | Public contest scoring LoRA, weight-diff or checkpoint submissions to an open model on held-out data, with model lineage preserved |
+| [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) | Phone app for local models | Runs GGUF chat, vision, Whisper and Stable Diffusion models offline on iPhone and Android |
 
 **[⬆ back to top](#contents)**
 
