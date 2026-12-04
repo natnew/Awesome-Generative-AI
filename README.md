@@ -588,6 +588,7 @@ CLI tools for interacting with AI models and building AI-powered workflows.
 * [Designs.ai](https://designs.ai/) - Helps users create designs and logos without technical expertise.
 * [Fronty AI](https://fronty.com/) - Converts images to HTML CSS for website design.
 * [objekto.io](https://objekto.io/en) - Designs print-ready multi-part 3D models from a few words, a photo or a sketch, then has them 3D printed and delivered in France.
+* [Animate4Me](https://animate4me.com/) - Turns a text prompt or an image into a ready Spine 4.2 2D animation (skeleton, atlas and texture) for game symbols, objects and characters; paid plans.
 
 **[⬆ back to top](#contents)**
 
