@@ -191,6 +191,7 @@ Got questions? Need help? Join our vibrant community in discussions, Q&A session
 [↑ Back to top](#contents)
 
 Explore more! Here's a list of additional resources, tools, communities, and reading materials to fuel your curiosity and knowledge in generative AI.
+- [Bulk AI Image Prompt CSV Templates](https://github.com/glydzlz/bulk-ai-image-prompt-csv-templates) — MIT-licensed examples of spreadsheet-driven image generation for product scenes, ads, apparel edits and game assets.
 
 [Discover More](LINK_TO_ADDITIONAL_RESOURCES.md)
 
