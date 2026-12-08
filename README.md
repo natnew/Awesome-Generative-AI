@@ -11,6 +11,7 @@
 
 | Resource | Category | Description |
 |----------|----------|-------------|
+| [FrameSprite](https://www.framesprite.com/) | Image Design | Browser AI 2D sprite sheet generator and animation tools |
 | [artgen](https://artgen.net/en/tools/image-to-pixel-art) | Image Design | Free browser AI image tools (pixel art, bg removal, ASCII) |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | Agent Frameworks | Stateful multi-agent orchestration |
 | [Inspect AI](https://inspect.ai-safety-institute.org.uk/) | Evaluation | UK AISI's open-source eval framework |
@@ -729,6 +730,7 @@ CLI tools for interacting with AI models and building AI-powered workflows.
 * [Leonardo.AI](https://leonardo.ai/) - AI image generation focused on game assets and consistency.
 * [Seedream](https://seed.bytedance.com/en/seedream4_0) - ByteDance image generation and editing model family for high-resolution image creation, multimodal editing, and reference-guided visual workflows.
 * [MakeImg](https://makeimg.ai/) - AI photo generator that turns a text prompt or reference photo into a new image, with 11 models (Nano Banana 2.1, GPT Image 2.5, FLUX.2 Pro, Imagen 4) and free daily credits.
+* [FrameSprite](https://www.framesprite.com/) - Browser-based AI 2D game sprite sheet generator and animation tool with free sprite sheet and tilemap utilities.
 
 **[⬆ back to top](#contents)**
 
