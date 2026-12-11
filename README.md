@@ -1319,6 +1319,8 @@ AI governance frameworks and regulations by jurisdiction.
 * [shortshort](https://www.shortshort.io/) - Turns one long talk, podcast, or course into vertical 9:16 shorts with word-by-word captions.
 * [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) - Open-source, self-hosted studio that turns a one-line idea into a short drama, short video or product ad through script, characters, scenes, props, storyboard shots, voice and edit.
 
+* [BeatMV](https://beatmv.ai/) - AI music video generator that turns any song or MP3 into a beat-synced video with editable scenes.
+
 **[⬆ back to top](#contents)**
 
 ##### Writing and Content Creation
