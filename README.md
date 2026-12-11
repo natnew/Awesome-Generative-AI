@@ -899,6 +899,7 @@ Structured learning paths and certifications for AI skills.
 * [Soundraw](https://soundraw.io/) - AI tool for creating royalty-free music.
 * [Evoke](https://evokemusic.ai/) - AI-powered music library with a diverse collection.
 * [YuE2](https://github.com/multimodal-art-projection/YuE) - Open-weight song generation model that plans melody and chords as an editable score before rendering vocals and accompaniment.
+* [BeatMusic](https://beatmusic.ai/) - AI music generator that turns a mood, style, or lyrics into original songs with vocals.
 
 **[⬆ back to top](#contents)**
 
