@@ -1303,10 +1303,10 @@ AI governance frameworks and regulations by jurisdiction.
 
 ##### Video
 
-* [Fliki](https://www.fliki.ai/) - Video creation tool.
+* [Fliki](https://fliki.ai/) - Video creation tool.
 * [Lumen5](https://www.lumen5.com/) - AI-powered platform for engaging video content creation.
 * [Synthesia](https://www.synthesia.io/) - Generates videos from text inputs.
-* [DeepBrain AI](https://www.deepbrain.ai/) - Video tool.
+* [DeepBrain AI](https://www.aistudios.com/) - Video tool.
 * [Runway](https://www.runwayml.com/) - Video tool.
 * [Pictory](https://www.pictory.ai/) - Video tool.
 * [Flexclip](https://www.flexclip.com/) - Offers templates and tools for editing and creating videos.
@@ -1318,6 +1318,7 @@ AI governance frameworks and regulations by jurisdiction.
 * [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - MIT-licensed, local-first TypeScript CLI and MCP toolkit for composing, editing, generating, and assembling videos from editable plan.json timelines.
 * [shortshort](https://www.shortshort.io/) - Turns one long talk, podcast, or course into vertical 9:16 shorts with word-by-word captions.
 * [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) - Open-source, self-hosted studio that turns a one-line idea into a short drama, short video or product ad through script, characters, scenes, props, storyboard shots, voice and edit.
+* [ActLike](https://actlikeai.video/) - Puts the person from one uploaded photo into a short trend clip or your own video, keeping the original moves, camera and sound; one-time credit packs from $3.49.
 
 **[⬆ back to top](#contents)**
 
