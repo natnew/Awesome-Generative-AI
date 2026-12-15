@@ -588,6 +588,7 @@ CLI tools for interacting with AI models and building AI-powered workflows.
 * [Designs.ai](https://designs.ai/) - Helps users create designs and logos without technical expertise.
 * [Fronty AI](https://fronty.com/) - Converts images to HTML CSS for website design.
 * [objekto.io](https://objekto.io/en) - Designs print-ready multi-part 3D models from a few words, a photo or a sketch, then has them 3D printed and delivered in France.
+* [Hang a Masterpiece](https://hangamasterpiece.com/your-room) - Maps the free wall space in a photo of a room and suggests public-domain paintings, sizes, frames and gallery-wall layouts drawn to scale, then prints them framed to order.
 
 **[⬆ back to top](#contents)**
 
