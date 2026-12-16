@@ -1320,6 +1320,7 @@ AI governance frameworks and regulations by jurisdiction.
 * [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) - Open-source, self-hosted studio that turns a one-line idea into a short drama, short video or product ad through script, characters, scenes, props, storyboard shots, voice and edit.
 
 **[⬆ back to top](#contents)**
+* [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform (image-to-video, lip sync, AI image editor) with an API and SDKs for developers.
 
 ##### Writing and Content Creation
 
