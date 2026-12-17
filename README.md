@@ -1312,6 +1312,7 @@ AI governance frameworks and regulations by jurisdiction.
 * [Flexclip](https://www.flexclip.com/) - Offers templates and tools for editing and creating videos.
 * [Elai](https://www.elai.io/) - Customized AI video creation platform.
 * [Veed.io](https://www.veed.io/) - Generates professional-quality videos with speech-to-subtitle features.
+* [SpokesX](https://www.spokesx.com/) - AI spokesperson and short-form marketing video workspace with brand profiles, reusable virtual actors, upfront credit quotes, and free browser planning tools.
 * [PVID](https://pvid.app/) - AI video generation platform for photo-to-video, text-to-video, and video-to-video workflows, with access to models such as Kling, Sora, and Veo.
 * [videos.social](https://videos.social) - Turns articles, PDFs, and prompts into narrated videos with editable scenes, scripts, and voiceovers.
 
