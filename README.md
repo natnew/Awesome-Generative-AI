@@ -228,6 +228,7 @@ Platforms for building, deploying, and managing AI agents at scale.
 | [Voiceflow](https://www.voiceflow.com/) | Voiceflow | Conversational agents | Visual design, multi-channel |
 | [Botpress](https://botpress.com/) | Botpress | Open-source agents | Self-hostable, visual flow builder |
 | [AI for Database](https://aifordatabase.com) | AI for Database | Database AI agents | Natural language queries, auto-refreshing dashboards, workflow triggers |
+| [Momentum AI](https://agents.needmomentum.com/ai-managed-agents/) | Momentum Digital | Managed business agents | Phones, inbox, reports, site watch, human approval gates, 49-row public proof ledger |
 
 **Microsoft Copilot Ecosystem Clarification:**
 
