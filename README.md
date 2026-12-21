@@ -921,6 +921,7 @@ Structured learning paths and certifications for AI skills.
 | [Portkey](https://portkey.ai/) | AI gateway | Observability, routing, fallbacks |
 | [Braintrust](https://www.braintrust.dev/) | Eval and logging platform | Experiments, datasets |
 | [Bifrost](https://github.com/maximhq/bifrost) | AI gateway | Provider routing, failover, guardrails, usage controls, MCP, observability |
+| [Agnost AI](https://agnost.ai/) | Evals for AI agents in production | Conversation and trace checks, eval datasets, evals in CI |
 
 
 **[⬆ back to top](#contents)**
