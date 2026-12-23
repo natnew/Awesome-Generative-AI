@@ -11,6 +11,7 @@
 
 | Resource | Category | Description |
 |----------|----------|-------------|
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Health AI & MCP | Zero-auth clinical Remote MCP server, 60 browser-private calculators, 52 health quizzes & 5 SKILL.md skills (Zero-PHI) |
 | [artgen](https://artgen.net/en/tools/image-to-pixel-art) | Image Design | Free browser AI image tools (pixel art, bg removal, ASCII) |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | Agent Frameworks | Stateful multi-agent orchestration |
 | [Inspect AI](https://inspect.ai-safety-institute.org.uk/) | Evaluation | UK AISI's open-source eval framework |
@@ -870,6 +871,7 @@ Structured learning paths and certifications for AI skills.
 | [Weavy](https://www.weavy.com/) | AI-powered design workflows |
 | [CoreML for YOLO](https://docs.ultralytics.com/) | CoreML export for YOLO11 models |
 | [Qwen](https://qwenlm.github.io/) | Qwen 3-Next open model |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth clinical Remote MCP server (`healthvietnam.com/mcp`), 60 browser-private medical calculators, 52 health quizzes, and 5 SKILL.md skills (Zero-PHI) |
 
 
 **[⬆ back to top](#contents)**
