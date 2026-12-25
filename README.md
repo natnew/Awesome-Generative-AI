@@ -1320,6 +1320,7 @@ AI governance frameworks and regulations by jurisdiction.
 * [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) - Open-source, self-hosted studio that turns a one-line idea into a short drama, short video or product ad through script, characters, scenes, props, storyboard shots, voice and edit.
 
 **[⬆ back to top](#contents)**
+- [aivd.ai](https://aivd.ai/) - Pay-as-you-go multi-model AI video, image, and audio studio covering 60+ models (Seedance 2.6 4K, Kling 4.5, Veo 3.1, HappyWan, Wan 3.0) on one shared credit wallet, plus free no-login prompt and per-second cost calculators.
 
 ##### Writing and Content Creation
 
