@@ -897,6 +897,7 @@ Structured learning paths and certifications for AI skills.
 * [Amper AI](https://www.aigems.net/) - Collaborates with musicians to generate original music datasets.
 * [Jukebox by OpenAI](https://openai.com/) - Generates music and singing in various styles based on user input.
 * [Soundraw](https://soundraw.io/) - AI tool for creating royalty-free music.
+* [VocalMe](https://vocalme.app/) - AI Music Generator that turns a prompt or your lyrics into full songs with vocals. VocalMe
 * [Evoke](https://evokemusic.ai/) - AI-powered music library with a diverse collection.
 * [YuE2](https://github.com/multimodal-art-projection/YuE) - Open-weight song generation model that plans melody and chords as an editable score before rendering vocals and accompaniment.
 
