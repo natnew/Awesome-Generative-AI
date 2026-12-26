@@ -1344,6 +1344,7 @@ AI governance frameworks and regulations by jurisdiction.
 * [Frase IO](https://www.frase.io/) - Optimizes high-quality SEO content and creates content briefs.
 * [Peppertype.ai](https://www.peppercontent.io/) -  Generates content for blogs, product descriptions, and social media.
 * [ImagineYourBook](https://www.imagineyourbook.com/) - Plans and drafts full-length books chapter by chapter, with series story bibles and EPUB, Word, and Markdown export.
+* [Artistik](https://artistik.ai) - Turns a written idea into a book, audiobook, podcast, comic, song or short video.
 
 **[⬆ back to top](#contents)**
 
