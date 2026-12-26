@@ -493,6 +493,7 @@ CLI tools for interacting with AI models and building AI-powered workflows.
 * [Aider](https://github.com/paul-gauthier/aider) - CLI pair programming tool for terminal-based coding.
 * [Continue](https://continue.dev/) - Open-source AI coding assistant, extensible.
 * [AppWizzy](https://appwizzy.com/) - AI web app builder with dedicated cloud development VMs, runtime templates, and Git-backed source editing.
+* [screenshot-to-code](https://github.com/abi/screenshot-to-code) - Open-source app that converts screenshots, mockups, Figma designs, and screen recordings into HTML, React, Vue, Bootstrap, or Ionic code.
 
 **[⬆ back to top](#contents)**
 
