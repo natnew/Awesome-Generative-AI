@@ -964,6 +964,7 @@ Structured learning paths and certifications for AI skills.
 * [Otter.ai](https://www.otter.ai/) - Transcription service.
 * [Fathom](https://www.fathom.ai/) - AI tool for data analysis in meetings.
 * [Glasp](https://glasp.co/) - Browser extension and web app that shows YouTube transcripts with AI summaries and highlights web pages and PDFs.
+* [GodMode](https://github.com/smol-ai/GodMode) - Open-source desktop browser that sends one prompt to several AI chat web apps at once and shows them side by side.
 
 **[⬆ back to top](#contents)**
 
