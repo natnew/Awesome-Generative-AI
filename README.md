@@ -11,6 +11,7 @@
 
 | Resource | Category | Description |
 |----------|----------|-------------|
+| [Image 2 Studio](https://image-2.org) | Image Design | GPT Image 2 poster, packshot, and typography studio (1 free daily render, no sign-up) |
 | [artgen](https://artgen.net/en/tools/image-to-pixel-art) | Image Design | Free browser AI image tools (pixel art, bg removal, ASCII) |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | Agent Frameworks | Stateful multi-agent orchestration |
 | [Inspect AI](https://inspect.ai-safety-institute.org.uk/) | Evaluation | UK AISI's open-source eval framework |
@@ -714,6 +715,7 @@ CLI tools for interacting with AI models and building AI-powered workflows.
   
 ##### Image Design
 
+* [Image 2 Studio](https://image-2.org) - Browser-based GPT Image 2 studio for posters, product packshots, thumbnails, and accurate typography (1 free daily render, no sign-up).
 * [artgen](https://artgen.net/en/tools/image-to-pixel-art) - Free browser AI image tools: image-to-pixel-art, background removal, ASCII art, and more (no signup for core tools).
 * [Midjourney](https://beta.midjourney.com/) - Image design tool.
 * [DALL·E 3 by OpenAI](https://openai.com/) - AI model for image synthesis from text prompts.
