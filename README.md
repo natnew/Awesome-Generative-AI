@@ -962,6 +962,7 @@ Structured learning paths and certifications for AI skills.
 * [Krisp](https://www.krisp.ai/) - Noise cancellation and voice enhancement for meetings.
 * [tl;dv](https://www.tldv.io/) - AI tool for meeting summaries.
 * [Otter.ai](https://www.otter.ai/) - Transcription service.
+* [Cue by Sophon](https://heycue.io/) - Desktop voice dictation, bot-free meeting transcription, and on-screen AI assistant for macOS and Windows (featured in Google DeepMind's Gemmaverse).
 * [Fathom](https://www.fathom.ai/) - AI tool for data analysis in meetings.
 * [Glasp](https://glasp.co/) - Browser extension and web app that shows YouTube transcripts with AI summaries and highlights web pages and PDFs.
 * [GodMode](https://github.com/smol-ai/GodMode) - Open-source desktop browser that sends one prompt to several AI chat web apps at once and shows them side by side.
