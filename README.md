@@ -13,7 +13,7 @@
 |----------|----------|-------------|
 | [artgen](https://artgen.net/en/tools/image-to-pixel-art) | Image Design | Free browser AI image tools (pixel art, bg removal, ASCII) |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | Agent Frameworks | Stateful multi-agent orchestration |
-| [Inspect AI](https://inspect.ai-safety-institute.org.uk/) | Evaluation | UK AISI's open-source eval framework |
+| [Inspect AI](https://inspect.aisi.org.uk/) | Evaluation | UK AISI's open-source eval framework |
 | [DSPy](https://github.com/stanfordnlp/dspy) | Frameworks | Programming (not prompting) LLMs |
 | [Pydantic AI](https://ai.pydantic.dev/) | Agent Frameworks | Type-safe, model-agnostic agents |
 | [RAGAS](https://github.com/explodinggradients/ragas) | Evaluation | RAG pipeline evaluation |
@@ -613,7 +613,7 @@ CLI tools for interacting with AI models and building AI-powered workflows.
 
 | Tool | Focus | Description |
 |------|-------|-------------|
-| [Inspect AI](https://inspect.ai-safety-institute.org.uk/) | General evaluation | UK AISI's open-source task-based eval framework |
+| [Inspect AI](https://inspect.aisi.org.uk/) | General evaluation | UK AISI's open-source task-based eval framework |
 | [HELM](https://crfm.stanford.edu/helm/) | Holistic evaluation | Stanford's comprehensive LLM benchmarks |
 | [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) | Benchmark suite | EleutherAI's 200+ task evaluation framework |
 | [DeepEval](https://github.com/confident-ai/deepeval) | LLM testing | Unit tests and CI/CD for LLM apps |
